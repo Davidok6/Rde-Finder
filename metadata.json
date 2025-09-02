@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Ride Finder Nigeria",
+  "description": "An application to compare prices of ride-sharing services like Uber and Bolt in Nigeria to find the cheapest option for your trip. Enter your pickup and destination to get instant, AI-generated price estimates.",
+  "requestFramePermissions": []
+}
